@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:SODKI;Douaa;;;
+FN:Douaa SODKI
+ORG:ProCard Maroc
+TITLE:Fondatrice
+TEL;TYPE=CELL,VOICE,WHATSAPP:+212603598393
+EMAIL;TYPE=INTERNET,WORK:procardmaroc@gmail.com
+URL;TYPE=WORK:https://procardmaroc.netlify.app/
+URL;TYPE=LinkedIn:https://www.linkedin.com/company/145513927/
+URL;TYPE=Instagram:https://www.instagram.com/procardmaroc/
+ADR;TYPE=WORK:;;;Casablanca;;;Maroc
+NOTE:Fondatrice de ProCard Maroc - cartes NFC et profils digitaux
+END:VCARD
